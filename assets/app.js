@@ -67,7 +67,7 @@
       return '<article>' +
         '<button class="back" data-go="projects"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"></path></svg>All projects</button>' +
         '<div class="d-head">' +
-          '<div class="d-title"><span class="client">' + esc(p.client) + '</span><h2>' + esc(p.title) + '</h2><span class="role">' + esc(p.role) + '</span></div>' +
+          '<div class="d-title"><span class="client">' + esc(p.brand || p.client) + '</span><h2>' + esc(p.title) + '</h2><span class="role">' + esc(p.role) + '</span></div>' +
           '<div class="d-side">' +
             (p.stats.length ? '<div class="d-stats">' + statsHtml(p.stats) + '</div>' : '') +
             (p.media.length ? '<div class="d-media">' + mediaHtml(p.media) + '</div>' : '') +
@@ -75,7 +75,7 @@
         '</div>' +
         '<div class="desc">' + p.desc.map(function (t) { return '<p>' + esc(t) + '</p>'; }).join('') + '</div>' +
         (p.links.length ? '<div class="links">' + p.links.map(function (l) { return '<a class="btn light" href="' + esc(l[1]) + '" target="_blank" rel="noopener">' + esc(l[0]) + '</a>'; }).join('') + '</div>' : '') +
-        videosHtml(p.videos, p.client.split('|')[0].trim()) +
+        videosHtml(p.videos, (p.brand || p.client).split('|')[0].trim()) +
         p.sections.map(function (s) {
           return '<section class="sec">' + (s[0] ? '<h3>' + esc(s[0]) + '</h3>' : '') + '<div class="cols">' + imgsHtml(s[1]) + '</div></section>';
         }).join('') +

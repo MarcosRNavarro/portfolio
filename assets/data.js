@@ -156,9 +156,9 @@ window.PORTFOLIO = {
   },
   {
    "id": "neutrox",
-   "client": "NEUTROX | NEUTROX WEEKEND 2018 · WSL",
+   "client": "NEUTROX WEEKEND 2018 · WSL | ART DIRECTOR/DESIGNER AND EVENT DESIGNER",
    "title": "Surf, skate and lifestyle festival on the beach.",
-   "role": "Senior Graphic Designer and Event Designer",
+   "role": "Art Director/Designer and Event Designer",
    "stats": [
     [
      "15k+",
@@ -234,13 +234,14 @@ window.PORTFOLIO = {
      ]
     ]
    ],
-   "links": []
+   "links": [],
+   "brand": "NEUTROX WEEKEND 2018 · WSL"
   },
   {
    "id": "globo",
-   "client": "GRUPO GLOBO | MENOS 30 FEST 2019",
+   "client": "GRUPO GLOBO · MENOS 30 FEST 2019 | ART DIRECTOR/DESIGNER AND EVENT DESIGNER",
    "title": "A festival for young entrepreneurs, built on empathy",
-   "role": "Graphic Designer and Event Designer",
+   "role": "Art Director/Designer and Event Designer",
    "stats": [
     [
      "4k+",
@@ -312,7 +313,8 @@ window.PORTFOLIO = {
      ]
     ]
    ],
-   "links": []
+   "links": [],
+   "brand": "GRUPO GLOBO · MENOS 30 FEST 2019"
   },
   {
    "id": "interfarma",
@@ -413,9 +415,9 @@ window.PORTFOLIO = {
   },
   {
    "id": "qualifest",
-   "client": "QUALICORP | QUALIFEST",
+   "client": "QUALICORP · QUALIFEST | ART DIRECTOR/DESIGNER AND EVENT DESIGNER",
    "title": "A New Year festival with DJ Alok for employees from all over Brazil",
-   "role": "Senior Graphic Designer and Event Designer",
+   "role": "Art Director/Designer and Event Designer",
    "stats": [
     [
      "+800",
@@ -498,11 +500,12 @@ window.PORTFOLIO = {
     ]
    ],
    "media": [],
-   "links": []
+   "links": [],
+   "brand": "QUALICORP · QUALIFEST"
   },
   {
    "id": "santarun",
-   "client": "POZEK GROUP | SANTA FUN RUN",
+   "client": "POZEK GROUP · SANTA FUN RUN | SENIOR GRAPHIC DESIGNER",
    "title": "The first running event sponsored by Pozek Group",
    "role": "Senior Graphic Designer",
    "stats": [
@@ -540,13 +543,14 @@ window.PORTFOLIO = {
      ]
     ]
    ],
-   "links": []
+   "links": [],
+   "brand": "POZEK GROUP · SANTA FUN RUN"
   },
   {
    "id": "moc",
-   "client": "AB INBEV | MASTERS OF CRAFT",
+   "client": "AB INBEV · MASTERS OF CRAFT | ART DIRECTOR/DESIGNER",
    "title": "The first global sales campaign of AB InBev.",
-   "role": "Graphic Designer",
+   "role": "Art Director/Designer",
    "stats": [
     [
      "4",
@@ -595,13 +599,14 @@ window.PORTFOLIO = {
    ],
    "videos": [],
    "media": [],
-   "links": []
+   "links": [],
+   "brand": "AB INBEV · MASTERS OF CRAFT"
   },
   {
    "id": "kinoplex",
-   "client": "KINOPLEX · XBOX | COPA KINOPLEX PES 2018",
+   "client": "COPA KINOPLEX PES 2018 | ART DIRECTOR/DESIGNER",
    "title": "A PES championship played inside movie theaters",
-   "role": "Graphic Designer",
+   "role": "Art Director/Designer",
    "stats": [
     [
      "1,312",
@@ -647,13 +652,14 @@ window.PORTFOLIO = {
      ]
     ]
    ],
-   "links": []
+   "links": [],
+   "brand": "COPA KINOPLEX PES 2018"
   },
   {
    "id": "bic",
-   "client": "BIC | CONNECTED — FUTURE IN SYNERGY",
+   "client": "BIC · CONNECTED — FUTURE IN SYNERGY | SENIOR GRAPHIC DESIGNER",
    "title": "A national convention to celebrate the year and plan the next",
-   "role": "Graphic Designer · Event Designer",
+   "role": "Senior Graphic Designer",
    "stats": [
     [
      "Nationwide",
@@ -710,13 +716,14 @@ window.PORTFOLIO = {
    ],
    "videos": [],
    "media": [],
-   "links": []
+   "links": [],
+   "brand": "BIC · CONNECTED — FUTURE IN SYNERGY"
   },
   {
    "id": "chevrolet",
-   "client": "CHEVROLET | CONEXÃO",
+   "client": "CONNECTION CHEVROLET | ART DIRECTOR/DESIGNER",
    "title": "Technology in motion: training dealer teams nationwide",
-   "role": "Graphic Designer",
+   "role": "Art Director/Designer",
    "stats": [
     [
      "Nationwide",
@@ -783,7 +790,8 @@ window.PORTFOLIO = {
     ]
    ],
    "media": [],
-   "links": []
+   "links": [],
+   "brand": "CONNECTION CHEVROLET"
   },
   {
    "id": "skate",
@@ -842,7 +850,7 @@ window.PORTFOLIO = {
   },
   {
    "id": "cellec",
-   "client": "CELLEC & BLACK BANSHEE STUDIOS",
+   "client": "CELLEC & BLACK BANSHEE STUDIOS | GRAPHIC DESIGNER · LEVEL DESIGNER",
    "title": "Game art, level design and studio branding",
    "role": "Graphic Designer · Level Designer",
    "stats": [
@@ -984,7 +992,8 @@ window.PORTFOLIO = {
       ]
      ]
     ]
-   ]
+   ],
+   "brand": "CELLEC & BLACK BANSHEE STUDIOS"
   },
   {
    "id": "uncle",
@@ -1319,18 +1328,6 @@ window.PORTFOLIO = {
    "videos": [],
    "gallery": [
     [
-     "assets/img/164_ui.webp",
-     true
-    ],
-    [
-     "assets/img/165_ui.webp",
-     true
-    ],
-    [
-     "assets/img/166_ui.webp",
-     true
-    ],
-    [
      "assets/img/167_ui.webp",
      true
     ],
@@ -1368,6 +1365,18 @@ window.PORTFOLIO = {
     ],
     [
      "assets/img/176_ui.webp",
+     true
+    ],
+    [
+     "assets/img/164_ui.webp",
+     true
+    ],
+    [
+     "assets/img/165_ui.webp",
+     true
+    ],
+    [
+     "assets/img/166_ui.webp",
      true
     ]
    ]
