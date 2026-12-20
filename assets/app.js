@@ -14,7 +14,7 @@
   // logos: two copies so the loop is seamless
   var logoHtml = D.logos.map(function (l) { return '<img src="' + esc(l.src) + '" alt="' + esc(l.name) + '" loading="lazy">'; }).join('');
   var logoCopy = D.logos.map(function (l) { return '<img src="' + esc(l.src) + '" alt="" aria-hidden="true" loading="lazy">'; }).join('');
-  document.getElementById('logos').innerHTML = logoHtml + logoCopy;
+  document.getElementById('logos').innerHTML = logoHtml;
 
   // hero video respects reduced motion
   var hero = document.querySelector('.hero-video');

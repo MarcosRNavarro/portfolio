@@ -33,11 +33,12 @@ button{font-family:inherit}
 .hero-photo.framed img{border-radius:24px;aspect-ratio:4/5;box-shadow:0 24px 60px rgba(0,0,0,.45);outline:6px solid #FFC800;outline-offset:-6px}
 
 /* logos */
-.clients{background:#fff;overflow:hidden;padding:40px 0;border-bottom:1px solid #e4e4e4}
-.track{display:flex;width:max-content;align-items:center;gap:72px;padding-right:72px;animation:rtl 70s linear infinite}
-.track img{height:44px;width:auto;display:block;filter:grayscale(1);opacity:.55;transition:filter .3s,opacity .3s}
-.track img:hover{filter:none;opacity:1}
-@keyframes rtl{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.clients{background:#fff;padding:48px 0;border-bottom:1px solid #e4e4e4}
+.logo-grid{display:grid;grid-template-columns:repeat(9,minmax(0,1fr));gap:40px 32px;align-items:center;justify-items:center}
+.logo-grid img{max-height:40px;max-width:100%;width:auto;height:auto;display:block;filter:grayscale(1);opacity:.55;transition:filter .3s,opacity .3s}
+.logo-grid img:hover{filter:none;opacity:1}
+@media (max-width:1000px){.logo-grid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:700px){.logo-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 24px}.logo-grid img{max-height:32px}}
 
 /* tabs */
 .tabs{position:sticky;top:72px;z-index:15;background:#f0f0f0;border-bottom:1px solid #e0e0e0}
